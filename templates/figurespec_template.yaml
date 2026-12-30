@@ -1,0 +1,43 @@
+# Declarative FigureSpec Template (compatible with dual-track Python/Origin plotting)
+schema_version: "1.0"
+
+runtime:
+  backend: "python"        # python | origin | both
+  journal: "nature"        # nature | science | cell | ieee | asme | elsevier | chinese_mech
+  chinese: false
+  usetex: false
+
+data:
+  - id: "main_dataset"
+    source_path: "data/experiment_results.csv"
+    data_provenance: "measured"   # measured | simulated_ode | synthetic_demo
+    sample_size_n: 8
+    uncertainty_metric: "SD"      # SD | SE | CI95 | none
+    columns:
+      x: "temperature_c"
+      y: "efficiency_pct"
+      group: "controller"
+
+page:
+  width_mm: 89.0
+  height_mm: 66.0
+  layout: "constrained"
+  panels: 1
+
+layers:
+  - id: "panel_a"
+    tag: "a"
+    x_label: "Temperature (°C)"
+    y_label: "Efficiency (%)"
+    spines_top_right: false
+    grid: "y"
+
+style:
+  palette: "okabe_ito"            # okabe_ito | nature | mech
+  redundant_encoding: true        # combine color with linestyle/marker
+  word_svg_outlined: false        # true for Word compatibility, false for editable vector art
+
+export:
+  formats: ["png", "svg", "pdf"]
+  dpi: 450
+  clean_metadata: true

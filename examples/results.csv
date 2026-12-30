@@ -1,0 +1,5 @@
+result_id,value,unit,metric,status
+R01,12.4,%,energy_reduction,verified
+R02,1.05,mm,peak_deflection,verified
+R03,285.0,ms,settling_time,verified
+R04,94.2,%,success_rate,verified

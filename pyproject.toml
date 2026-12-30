@@ -1,0 +1,72 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "academic-writing-kit"
+version = "0.1.0"
+description = "Portable, AI-native scientific research & academic writing workbench: local semantic/OCR PDF search, result_id numeric reconciliation, prose linting, publication Matplotlib presets, BibTeX verification, and DOCX/PDF metadata scrubbing."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+keywords = [
+    "academic-writing",
+    "scientific-writing",
+    "bibtex",
+    "matplotlib",
+    "pdf-search",
+    "reproducible-research",
+    "docx",
+    "latex",
+    "typst",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Text Processing :: Markup",
+]
+dependencies = []
+
+[project.optional-dependencies]
+search = ["PyMuPDF>=1.24", "scikit-learn>=1.4", "numpy>=1.26", "scipy>=1.11", "threadpoolctl>=3.2"]
+cite = ["requests>=2.31", "bibtexparser>=1.4"]
+docs = ["python-docx>=1.1", "lxml>=5.0", "pypdf>=4.0", "Pillow>=10.0", "PyMuPDF>=1.24", "latex2mathml>=3.77"]
+plot = ["matplotlib>=3.8", "numpy>=1.26", "pandas>=2.1", "PyYAML>=6.0", "Pillow>=10.0", "PyMuPDF>=1.24"]
+windows = ["pywin32>=306; sys_platform == 'win32'"]
+all = [
+    "PyMuPDF>=1.24",
+    "python-docx>=1.1",
+    "lxml>=5.0",
+    "pypdf>=4.0",
+    "Pillow>=10.0",
+    "requests>=2.31",
+    "bibtexparser>=1.4",
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "PyYAML>=6.0",
+    "scikit-learn>=1.4",
+    "scipy>=1.11",
+    "threadpoolctl>=3.2",
+    "latex2mathml>=3.77",
+    "SciencePlots>=2.1",
+    "openpyxl>=3.1",
+    "pint>=0.23",
+    "uncertainties>=3.1",
+    "sympy>=1.12",
+    "pywin32>=306; sys_platform == 'win32'",
+]
+
+[project.scripts]
+academic-kit = "tools.writing_pipeline:main"
+
+[tool.setuptools]
+packages = ["tools"]

@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="academic-writing-kit end-to-end research and writing pipeline">
+  <defs>
+    <linearGradient id="plBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <marker id="plArrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+  </defs>
+
+  <rect x="8" y="8" width="1184" height="404" rx="20" fill="url(#plBg)" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="42" y="48" fill="#F8FAFC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="700">
+    End-to-End Verifiable Scientific Writing Pipeline
+  </text>
+  <text x="42" y="70" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Inter, Helvetica, Arial, sans-serif" font-size="13">
+    Unified CLI (`tools/writing_pipeline.py`) connecting local literature search, numeric truth checks, prose linting, plotting, and clean delivery
+  </text>
+
+  <!-- Stage 1 -->
+  <g transform="translate(42, 98)">
+    <rect x="0" y="0" width="202" height="164" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.4"/>
+    <rect x="14" y="14" width="60" height="22" rx="6" fill="#0C4A6E"/>
+    <text x="44" y="29" text-anchor="middle" fill="#7DD3FC" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700">01 FIND</text>
+    <text x="14" y="58" fill="#F8FAFC" font-family="'Cascadia Code', Consolas, monospace" font-size="14" font-weight="700">search</text>
+    <text x="14" y="80" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="12">Local PDF &amp; OCR Index</text>
+    <text x="14" y="102" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.2">Bilingual + LSA semantic</text>
+    <text x="14" y="120" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.2">Regex, table &amp; eq filters</text>
+    <text x="14" y="138" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.2">User-supplied PDFs only</text>
+  </g>
+  <line x1="244" y1="180" x2="268" y2="180" stroke="#38BDF8" stroke-width="2" marker-end="url(#plArrow)"/>
+
+  <!-- Stage 2 -->
+  <g transform="translate(274, 98)">
+    <rect x="0" y="0" width="202" height="164" rx="14" fill="#0F172A" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="1.4"/>
+    <rect x="14" y="14" width="66" height="22" rx="6" fill="#451A03"/>
+    <text x="47" y="29" text-anchor="middle" fill="#FDE68A" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700">02 AUDIT</text>
+    <text x="14" y="58" fill="#F8FAFC" font-family="'Cascadia Code', Consolas, monospace" font-size="14" font-weight="700">numbers</text>
+    <text x="14" y="80" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="12">Quantitative Truth Gate</text>
+    <text x="14" y="102" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.2">Matches result_id tags</text>
+    <text x="14" y="120" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.2">Cross-checks CSV + JSON</text>
+    <text x="14" y="138" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.2">Prevents metric drift</text>
+  </g>
+  <line x1="476" y1="180" x2="500" y2="180" stroke="#38BDF8" stroke-width="2" marker-end="url(#plArrow)"/>
+
+  <!-- Stage 3 -->
+  <g transform="translate(506, 98)">
+    <rect x="0" y="0" width="202" height="164" rx="14" fill="#0F172A" stroke="#34D399" stroke-opacity="0.6" stroke-width="1.4"/>
+    <rect x="14" y="14" width="74" height="22" rx="6" fill="#064E3B"/>
+    <text x="51" y="29" text-anchor="middle" fill="#A7F3D0" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700">03 POLISH</text>
+    <text x="14" y="58" fill="#F8FAFC" font-family="'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="700">prose-lint</text>
+    <text x="14" y="80" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="12">Style &amp; Citation Checks</text>
+    <text x="14" y="102" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.2">Flags AI clichés &amp; filler</text>
+    <text x="14" y="120" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.2">cite-verify &amp; ref-sync</text>
+    <text x="14" y="138" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.2">Checks spacing &amp; units</text>
+  </g>
+  <line x1="708" y1="180" x2="732" y2="180" stroke="#38BDF8" stroke-width="2" marker-end="url(#plArrow)"/>
+
+  <!-- Stage 4 -->
+  <g transform="translate(738, 98)">
+    <rect x="0" y="0" width="202" height="164" rx="14" fill="#0F172A" stroke="#818CF8" stroke-opacity="0.65" stroke-width="1.4"/>
+    <rect x="14" y="14" width="62" height="22" rx="6" fill="#312E81"/>
+    <text x="45" y="29" text-anchor="middle" fill="#C7D2FE" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700">04 PLOT</text>
+    <text x="14" y="58" fill="#F8FAFC" font-family="'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="700">replot / fig</text>
+    <text x="14" y="80" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="12">Publication Figures</text>
+    <text x="14" y="102" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.2">Journal Matplotlib theme</text>
+    <text x="14" y="120" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.2">fig-audit DPI &amp; layout</text>
+    <text x="14" y="138" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.2">Vector diagram helpers</text>
+  </g>
+  <line x1="940" y1="180" x2="964" y2="180" stroke="#38BDF8" stroke-width="2" marker-end="url(#plArrow)"/>
+
+  <!-- Stage 5 -->
+  <g transform="translate(970, 98)">
+    <rect x="0" y="0" width="188" height="164" rx="14" fill="#0A1F1C" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.4"/>
+    <rect x="14" y="14" width="76" height="22" rx="6" fill="#064E3B"/>
+    <text x="52" y="29" text-anchor="middle" fill="#6EE7B7" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700">05 DELIVER</text>
+    <text x="14" y="58" fill="#F8FAFC" font-family="'Cascadia Code', Consolas, monospace" font-size="13.5" font-weight="700">compile / pdf</text>
+    <text x="14" y="80" fill="#A7F3D0" font-family="'Segoe UI', Arial, sans-serif" font-size="12">Clean Delivery &amp; Scrub</text>
+    <text x="14" y="102" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="11.2">DOCX / LaTeX / PDF build</text>
+    <text x="14" y="120" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="11.2">meta_scrubber hygiene</text>
+    <text x="14" y="138" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="11.2">contact-sheet QA grid</text>
+  </g>
+
+  <!-- Bottom Foundation Cards -->
+  <g transform="translate(42, 290)">
+    <rect x="0" y="0" width="356" height="96" rx="12" fill="#111C2E" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.2"/>
+    <text x="16" y="26" fill="#7DD3FC" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700">SOPs, Prompts &amp; Venue Guides</text>
+    <text x="16" y="48" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="11.8">4-stage human-AI writing SOP, anti-AI style</text>
+    <text x="16" y="66" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="11.8">rules, peer-review simulation, and journal</text>
+    <text x="16" y="83" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.3">formatting checklists (`guides/` &amp; `templates/`).</text>
+  </g>
+
+  <g transform="translate(422, 290)">
+    <rect x="0" y="0" width="356" height="96" rx="12" fill="#181711" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="16" y="26" fill="#FDE68A" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700">2-Second Runnable Examples</text>
+    <text x="16" y="48" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="11.8">Bundled `examples/` draft, `results.csv`,</text>
+    <text x="16" y="66" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="11.8">`calculation.json`, and `sample_bib.bib` run</text>
+    <text x="16" y="83" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.3">immediately with minimal Python dependencies.</text>
+  </g>
+
+  <g transform="translate(802, 290)">
+    <rect x="0" y="0" width="356" height="96" rx="12" fill="#111F1B" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="16" y="26" fill="#A7F3D0" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700">Project Scaffolding &amp; AI Runbook</text>
+    <text x="16" y="48" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="11.8">`init_paper_project.mjs` + `git-checkpoint.mjs`</text>
+    <text x="16" y="66" fill="#CBD5E1" font-family="'Segoe UI', Arial, sans-serif" font-size="11.8">and public `AGENTS.md` keep AI assistants</text>
+    <text x="16" y="83" fill="#94A3B8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.3">strictly grounded in verifiable local evidence.</text>
+  </g>
+</svg>

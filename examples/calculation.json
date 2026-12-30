@@ -1,0 +1,34 @@
+[
+  {
+    "result_id": "R01",
+    "metric": "energy_reduction",
+    "value": 12.4,
+    "unit": "%",
+    "status": "verified",
+    "note": "Synthetic demo baseline comparison"
+  },
+  {
+    "result_id": "R02",
+    "metric": "peak_deflection",
+    "value": 1.05,
+    "unit": "mm",
+    "status": "verified",
+    "note": "Synthetic demo deflection measurement"
+  },
+  {
+    "result_id": "R03",
+    "metric": "settling_time",
+    "value": 0.285,
+    "unit": "s",
+    "status": "verified",
+    "note": "Stored in seconds to demonstrate automatic SI conversion against 285.0 ms"
+  },
+  {
+    "result_id": "R04",
+    "metric": "success_rate",
+    "value": 94.2,
+    "unit": "%",
+    "status": "verified",
+    "note": "Synthetic demo trial success rate"
+  }
+]

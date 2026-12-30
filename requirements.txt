@@ -1,0 +1,5 @@
+# Core CLI (--help, --version, numbers, prose-lint, doctor, offline ref-sync/cite-verify)
+# works with Python 3.10+ standard library only!
+# Install optional feature extras via:
+#   pip install -e ".[search,cite,docs,plot]"
+# or install requirements-optional.txt directly.

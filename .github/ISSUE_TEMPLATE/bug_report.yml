@@ -1,0 +1,25 @@
+name: Bug Report
+description: Report a reproducible issue in academic-writing-kit
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Briefly describe the bug and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      placeholder: |
+        python -B tools/writing_pipeline.py doctor
+        python -B tools/writing_pipeline.py numbers ...
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: "OS, Python version, Node version, installed optional extras"

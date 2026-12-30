@@ -1,0 +1,22 @@
+{
+  "name": "academic-writing-kit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Portable Node.js helpers for project scaffolding, safe Git checkpoints, and Mermaid diagram rendering.",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "check": "node --check tools/init_paper_project.mjs && node --check tools/git-checkpoint.mjs",
+    "init-project": "node tools/init_paper_project.mjs",
+    "checkpoint": "node tools/git-checkpoint.mjs",
+    "doctor": "python -B tools/writing_doctor.py",
+    "pipeline": "python -B tools/writing_pipeline.py",
+    "mmdc": "mmdc"
+  },
+  "optionalDependencies": {
+    "@mermaid-js/mermaid-cli": "^11.4.2",
+    "sharp": "^0.33.5"
+  }
+}

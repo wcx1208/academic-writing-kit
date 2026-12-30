@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+
+# Node.js
+node_modules/
+tools/node_modules/
+npm-debug.log*
+
+# Local caches, indexes, and binaries
+.cache/
+_cache/
+_research/
+tools/bin/
+tools/tessdata/
+tools/puppeteer-config.json
+*.sqlite3
+*.npz
+*.traineddata
+*.exe
+*.dll
+
+# Local user PDF libraries & private projects
+papers/
+projects/
+library_config.json
+*.local.json
+
+# LaTeX / Typst / Office build artifacts
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.tmp
+~$*.docx
+~$*.doc
+_tmp/
+*.bak
+.DS_Store
+Thumbs.db

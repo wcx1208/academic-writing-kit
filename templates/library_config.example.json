@@ -1,0 +1,16 @@
+{
+  "libraries": {
+    "default": [
+      "./papers"
+    ],
+    "exemplars": [
+      "./papers/exemplars"
+    ],
+    "references": [
+      "./papers/references"
+    ]
+  },
+  "cache_dir": "./.cache/academic-writing",
+  "tessdata_dir": "./tools/tessdata",
+  "note": "Copy this file to library_config.json (gitignored) and add your own local PDF folders."
+}
