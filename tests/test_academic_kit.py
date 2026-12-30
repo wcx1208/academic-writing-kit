@@ -310,8 +310,6 @@ class TestPrivacyAndRepoHygiene(unittest.TestCase):
         bad_spaces: list[str] = []
         extra_terms = [t.strip() for t in os.getenv("PRIVACY_CHECK_TERMS", "").split(",") if t.strip()]
 
-        self.assertFalse((REPO_ROOT / ".github" / "workflows").exists(), ".github/workflows must not exist")
-
         for p in REPO_ROOT.rglob("*"):
             if ".git" in p.parts:
                 continue

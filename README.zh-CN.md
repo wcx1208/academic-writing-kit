@@ -10,7 +10,7 @@
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](#安装方式)
 [![Core Deps](https://img.shields.io/badge/Core%20Deps-Zero%20(stdlib)-10B981.svg)](#两秒快速体验)
 [![Node.js](https://img.shields.io/badge/Node.js-18%2B%20(可选)-339933.svg)](#安装方式)
-[![CI Template](https://img.shields.io/badge/CI-Template%20Included-64748B.svg)](docs/ci.yml.example)
+[![CI](https://github.com/wcx1208/academic-writing-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/wcx1208/academic-writing-kit/actions/workflows/ci.yml)
 
 [English](README.md) · **简体中文**
 
