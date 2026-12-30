@@ -1,0 +1,40 @@
+# Copy this file to .github/workflows/ci.yml after enabling workflow permissions.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python-version: ["3.11", "3.13"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Compile Python sources
+        run: python -B -m compileall -q tools tests
+      - name: Syntax-check Node scripts
+        run: |
+          node --check tools/init_paper_project.mjs
+          node --check tools/git-checkpoint.mjs
+      - name: Run unit tests (zero-heavy-dep core + privacy scan)
+        run: python -B -m unittest discover -s tests -v
+      - name: Smoke test CLI & examples
+        run: |
+          python -B tools/writing_pipeline.py --version
+          python -B tools/writing_pipeline.py --help
+          python -B tools/writing_pipeline.py numbers examples/sample_draft.md --table examples/results.csv --source examples/calculation.json
+          python -B tools/writing_pipeline.py prose-lint examples/sample_draft.md --data examples/results.csv
+          python -B tools/writing_pipeline.py doctor
