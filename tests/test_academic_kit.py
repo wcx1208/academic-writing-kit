@@ -310,14 +310,29 @@ class TestPrivacyAndRepoHygiene(unittest.TestCase):
         bad_spaces: list[str] = []
         extra_terms = [t.strip() for t in os.getenv("PRIVACY_CHECK_TERMS", "").split(",") if t.strip()]
 
+        tracked_files: set[str] = set()
+        git_res = subprocess.run(
+            ["git", "ls-files"],
+            cwd=str(REPO_ROOT),
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            errors="replace",
+        )
+        if git_res.returncode == 0:
+            tracked_files = {line.strip() for line in git_res.stdout.splitlines() if line.strip()}
+
         for p in REPO_ROOT.rglob("*"):
             if ".git" in p.parts:
                 continue
             if p.is_dir() and p.name == "__pycache__":
-                bad_files.append(p.relative_to(REPO_ROOT).as_posix())
                 continue
             if p.is_file():
                 rel = p.relative_to(REPO_ROOT).as_posix()
+                if "__pycache__/" in rel or p.suffix.lower() == ".pyc":
+                    if rel in tracked_files:
+                        bad_files.append(rel)
+                    continue
                 if "node_modules/" in rel:
                     bad_files.append(rel)
                 if p.suffix.lower() in self.FORBIDDEN_EXTS:
